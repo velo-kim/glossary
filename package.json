@@ -1,0 +1,13 @@
+{
+  "name": "glossary",
+  "private": true,
+  "type": "module",
+  "description": "개념 정리 페이지 모음 (GitHub Pages로 정적 서빙, 빌드 없음)",
+  "scripts": {
+    "dev": "vite",
+    "dev:mcp": "vite --open /mcp/"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
