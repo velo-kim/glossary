@@ -5,9 +5,11 @@
   "description": "개념 정리 페이지 모음 (GitHub Pages로 정적 서빙, 빌드 없음)",
   "scripts": {
     "dev": "vite",
-    "dev:mcp": "vite --open /mcp/"
+    "dev:mcp": "vite --open /mcp/",
+    "check": "node mcp/tools/check.js mcp/index.html"
   },
   "devDependencies": {
+    "htmlparser2": "^12.0.0",
     "vite": "^8.4.2"
   }
 }
